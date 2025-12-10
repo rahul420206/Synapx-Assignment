@@ -6,7 +6,7 @@ import { processClaimDocument } from './services/geminiService';
 import { AgentDecision, ProcessingState, ClaimAttachment } from './types';
 
 const App: React.FC = () => {
-  const [claimText, setClaimText] = useState<string>(''); 
+  const [claimText, setClaimText] = useState<string>('');   
   const [attachment, setAttachment] = useState<ClaimAttachment | null>(null);
   
   const [decision, setDecision] = useState<AgentDecision | null>(null);
