@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoClaim AI Agent</title>
+    <style>
+      :root {
+        --border-color: #ccc;
+        --bg-color: #f9f9f9;
+        --text-color: #333;
+        --primary-color: #222;
+      }
+      
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: var(--text-color);
+        line-height: 1.5;
+        margin: 0;
+        padding: 20px;
+        background-color: #fff;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      header {
+        border-bottom: 1px solid var(--border-color);
+        margin-bottom: 30px;
+        padding-bottom: 10px;
+      }
+
+      .grid-layout {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+      }
+
+      @media (max-width: 768px) {
+        .grid-layout {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* Form Elements */
+      textarea {
+        width: 100%;
+        min-height: 500px;
+        padding: 10px;
+        font-family: monospace;
+        border: 1px solid var(--border-color);
+        margin-bottom: 10px;
+        box-sizing: border-box;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+      }
+
+      button {
+        padding: 10px 20px;
+        cursor: pointer;
+        font-size: 1rem;
+        border: 1px solid var(--border-color);
+        background: #f0f0f0;
+      }
+
+      button.primary {
+        background: var(--primary-color);
+        color: white;
+        border-color: var(--primary-color);
+      }
+      
+      button:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+      }
+
+      input[type="file"] {
+        margin: 10px 0;
+      }
+
+      .card {
+        border: 1px solid var(--border-color);
+        padding: 20px;
+        margin-bottom: 20px;
+        background: var(--bg-color);
+      }
+
+      .decision-box {
+        background: #eee;
+        padding: 20px;
+        margin-bottom: 30px;
+        border: 2px solid #333;
+      }
+
+      h2, h3 { margin-top: 0; }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+      }
+      
+      td, th {
+        border-bottom: 1px solid var(--border-color);
+        padding: 8px 0;
+        text-align: left;
+      }
+      
+      th {
+        color: #666;
+        font-weight: normal;
+        width: 40%;
+      }
+
+      .missing-field { color: #d32f2f; }
+      .tag {
+        display: inline-block;
+        padding: 2px 6px;
+        background: #ddd;
+        border-radius: 4px;
+        font-size: 0.85em;
+        margin-right: 5px;
+      }
+
+      .file-preview {
+        padding: 20px;
+        border: 1px dashed #999;
+        text-align: center;
+        background: #f4f4f4;
+        margin-bottom: 10px;
+      }
+      
+      .error-msg {
+        background: #ffebee;
+        color: #c62828;
+        padding: 10px;
+        margin-top: 10px;
+        border: 1px solid #ef9a9a;
+      }
+    </style>
+  <script type="importmap">
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

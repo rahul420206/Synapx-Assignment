@@ -1,0 +1,5 @@
+{
+  "name": "AutoClaim AI Agent",
+  "description": "An autonomous agent that processes First Notice of Loss (FNOL) documents, extracts critical data, and routes claims based on risk and complexity logic.",
+  "requestFramePermissions": []
+}
